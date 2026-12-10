@@ -3,7 +3,7 @@
  "package": "phonors",
  "version": "1.0.0",
  "title": "مكتبة phonors للغة APL",
- "description": "مكتبة phonors للغة APL. كلمات عربية للغة APL تلف حزمة phonors.",
+ "description": "نوى سريعة بلغة Rust لحسابات الفونونات بأسماء عربية: المعادلات الطبيعية ودوران اللفّ.",
  "entry": "phonors_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
